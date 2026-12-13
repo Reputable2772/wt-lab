@@ -1,0 +1,8 @@
+services:
+  php-server:
+    build: .
+    container_name: php-server
+    restart: unless-stopped
+    ports:
+      - "8080:80"
+

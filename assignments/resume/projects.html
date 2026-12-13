@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projects — Gokul Selvan R Kumar</title>
+  <meta name="description" content="Selected software projects by Gokul Selvan R Kumar.">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- The nav and footer are the same on all four pages; edit them together. -->
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html">Gokul<span>.</span></a>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="resume.html">Resume</a>
+        <a href="biodata.html">Biodata</a>
+        <a href="projects.html" class="is-active">Projects</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <p class="eyebrow">04 / Projects</p>
+      <h1>Things I've built.</h1>
+      <p class="lead">
+        Three projects spanning machine learning, full-stack development, and
+        game development.
+      </p>
+      <div class="actions">
+        <a class="btn" href="https://github.com/mgokulselvan" target="_blank" rel="noopener">GitHub profile</a>
+      </div>
+    </section>
+
+    <section class="section" id="agnews">
+      <div class="section-head"><span class="section-num">01</span><h2>AG News Topic Classification</h2></div>
+      <div class="prose">
+        <p>
+          <strong>Problem:</strong> classify 120,000 news articles into four
+          topics — World, Sports, Business, and Sci/Tech.
+        </p>
+        <p>
+          An end-to-end NLP pipeline that preprocesses text with NLTK and trains
+          a recurrent neural network from scratch in TensorFlow/Keras.
+        </p>
+      </div>
+      <ul class="tags">
+        <li class="tag">Python</li><li class="tag">TensorFlow/Keras</li><li class="tag">NLTK</li>
+        <li class="tag">NumPy</li><li class="tag">Pandas</li>
+      </ul>
+      <ul class="feature-list">
+        <li>Tokenization, stopword removal, and WordNet lemmatization with NLTK.</li>
+        <li>One-hot hashing into a ~117K-word vocabulary, with sequences padded to 300 tokens.</li>
+        <li>Embedding (100-d) plus SimpleRNN (128 units) softmax classifier, trained on GPU.</li>
+        <li>Adam with early stopping and best-weight restoration, reaching 91.3% validation accuracy.</li>
+      </ul>
+    </section>
+
+    <section class="section" id="chat">
+      <div class="section-head"><span class="section-num">02</span><h2>ChatX – Real-Time Chat Application</h2></div>
+      <div class="prose">
+        <p>
+          <strong>Problem:</strong> real-time one-to-one messaging with secure
+          authentication and a persistent conversation history.
+        </p>
+        <p>
+          A full-stack application built with React 19, Node.js, Express 5,
+          MongoDB, and Socket.IO for live message delivery.
+        </p>
+      </div>
+      <ul class="tags">
+        <li class="tag">React 19</li><li class="tag">Node.js</li><li class="tag">Express 5</li>
+        <li class="tag">MongoDB</li><li class="tag">Socket.IO</li><li class="tag">JWT</li>
+      </ul>
+      <ul class="feature-list">
+        <li>Email/password authentication, email OTP via Nodemailer, and Google OAuth 2.0 via Passport.js.</li>
+        <li>JWTs in HTTP-only cookies securing REST endpoints and Socket.IO connections.</li>
+        <li>Socket middleware with per-user socket mapping for targeted message delivery.</li>
+        <li>MongoDB schemas for users, contacts, conversations, and messages.</li>
+        <li>React frontend with protected routes, Tailwind CSS, DaisyUI, and live message updates.</li>
+      </ul>
+    </section>
+
+    <section class="section" id="chess">
+      <div class="section-head"><span class="section-num">03</span><h2>Chess Game with CLI and Pygame GUI</h2></div>
+      <div class="prose">
+        <p>
+          <strong>Problem:</strong> build a complete two-player chess game with
+          both command-line and graphical interfaces.
+        </p>
+        <p>
+          Written in Python with an 8×8 matrix board and separate move
+          generation, notation, execution, and rendering layers.
+        </p>
+      </div>
+      <ul class="tags">
+        <li class="tag">Python</li><li class="tag">Pygame</li>
+        <li class="tag">Pillow</li><li class="tag">OOP</li>
+      </ul>
+      <ul class="feature-list">
+        <li>Pseudo-legal move generation for every piece, filtered by simulating each move and rejecting those that leave the king in check.</li>
+        <li>Castling, en passant, pawn promotion, and move history.</li>
+        <li>Checkmate, stalemate, threefold repetition, 75-move, and insufficient-material draw detection.</li>
+        <li>A 60 FPS Pygame GUI with click-to-select movement, highlighting, and a promotion picker.</li>
+      </ul>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <p>&copy; 2026 Gokul Selvan R Kumar</p>
+        <nav class="footer-nav" aria-label="Footer">
+          <a href="index.html">Home</a>
+          <a href="resume.html">Resume</a>
+          <a href="biodata.html">Biodata</a>
+          <a href="projects.html">Projects</a>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <p>Bengaluru, Karnataka</p>
+        <p><a href="mailto:mgokulselvan@gmail.com">mgokulselvan@gmail.com</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>

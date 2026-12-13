@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Resume — Gokul Selvan R Kumar</title>
+  <meta name="description" content="Resume of Gokul Selvan R Kumar: education, technical skills, projects, and achievements.">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- The nav and footer are the same on all four pages; edit them together. -->
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html">Gokul<span>.</span></a>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="resume.html" class="is-active">Resume</a>
+        <a href="biodata.html">Biodata</a>
+        <a href="projects.html">Projects</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero section--flush resume-intro">
+      <div class="resume-head">
+        <img class="avatar" src="photograph.jpg" alt="Portrait of Gokul Selvan R Kumar" width="600" height="750" decoding="async">
+        <div>
+          <p class="eyebrow">Curriculum Vitae</p>
+          <h1>Gokul Selvan R Kumar</h1>
+          <p class="lead">Computer Science &amp; Engineering Student</p>
+          <div class="resume-contact">
+            <span>Bengaluru, Karnataka</span>
+            <a href="mailto:mgokulselvan@gmail.com">mgokulselvan@gmail.com</a>
+            <a href="tel:+917019672707">+91 70196 72707</a>
+            <a href="https://github.com/mgokulselvan" target="_blank" rel="noopener">GitHub</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-head"><span class="section-num">01</span><h2>About me</h2></div>
+      <div class="prose">
+        <p>
+          Computer Science and Engineering undergraduate at Bangalore
+          Institute of Technology with a CGPA of 9.35/10. Interested in machine
+          learning, natural language processing, full-stack development, and
+          databases. Looking for an internship where I can contribute to real
+          software and keep learning.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-head"><span class="section-num">02</span><h2>Education</h2></div>
+      <table class="table">
+        <thead>
+          <tr><th>Qualification</th><th>Institution</th><th>Year</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>B.E. Computer Science &amp; Engineering<br>
+              <small>CGPA 9.35/10 · SGPA: 9.35, 9.9, 9.1, 9.05</small>
+            </td>
+            <td>Bangalore Institute of Technology, Bengaluru</td>
+            <td>2024 – Present</td>
+          </tr>
+          <tr>
+            <td>12th Grade (PCM + Computer Science)<br>
+              <small>97.33% — Distinction</small>
+            </td>
+            <td>KLE's S. Nijalingappa PU College, Bengaluru</td>
+            <td>2024</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="section">
+      <div class="section-head"><span class="section-num">03</span><h2>Technical skills</h2></div>
+      <div class="skills">
+        <div class="skill-group">
+          <h3>Programming</h3>
+          <ul><li>Python</li><li>JavaScript</li><li>TypeScript</li><li>C++</li><li>SQL</li></ul>
+        </div>
+        <div class="skill-group">
+          <h3>Machine learning</h3>
+          <ul><li>Classification</li><li>Ensemble methods</li><li>Neural networks</li><li>NLP</li><li>Model tuning</li></ul>
+        </div>
+        <div class="skill-group">
+          <h3>Web &amp; backend</h3>
+          <ul><li>React.js</li><li>Node.js</li><li>Express.js</li><li>REST APIs</li><li>Socket.IO</li></ul>
+        </div>
+        <div class="skill-group">
+          <h3>Databases &amp; tools</h3>
+          <ul><li>MongoDB</li><li>Oracle Database</li><li>Git</li><li>Docker</li><li>Linux</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-head"><span class="section-num">04</span><h2>Projects</h2></div>
+      <article class="entry">
+        <div class="entry-head"><h3>AG News Topic Classification</h3><span class="meta">Python · TensorFlow/Keras · NLTK</span></div>
+        <p>
+          Text classification on 120K news articles across four topics, using
+          NLTK preprocessing and a from-scratch Embedding + SimpleRNN model to
+          reach 91.3% validation accuracy.
+        </p>
+      </article>
+      <article class="entry">
+        <div class="entry-head"><h3>ChatX – Real-Time Chat Application</h3><span class="meta">React 19 · Node.js · Express 5 · MongoDB · Socket.IO</span></div>
+        <p>
+          Full-stack one-to-one chat with email/password, OTP, and Google OAuth,
+          JWT-protected routes and sockets, and persisted conversation history.
+        </p>
+      </article>
+      <article class="entry">
+        <div class="entry-head"><h3>Chess Game with CLI and Pygame GUI</h3><span class="meta">Python · Pygame · Pillow</span></div>
+        <p>
+          Two-player chess with CLI and Pygame interfaces, legal move filtering,
+          castling, en passant, promotion, and draw detection.
+        </p>
+      </article>
+    </section>
+
+    <section class="section">
+      <div class="section-head"><span class="section-num">05</span><h2>Certifications &amp; achievements</h2></div>
+      <article class="entry">
+        <div class="entry-head"><h3>Docker Essentials: A Developer Introduction</h3><span class="meta">IBM · Cognitive Class</span></div>
+      </article>
+      <ul class="feature-list">
+        <li>Xcelerate 24-Hour Hackathon, NIKSHATRA E-Summit 2025.</li>
+        <li>amBITion 2.0 Hackathon, Dept. of CSE, BIT.</li>
+        <li>Codeathon 2025 (DevSoc x GeeksforGeeks).</li>
+        <li>Hack4Future National Level Hackathon, Christ Academy.</li>
+        <li>UI/UX Competition 2024 and TechXibit Project Exhibition 2025.</li>
+        <li>7-Day Hard Challenge 2.0 Bootcamp (GDG), BIT.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <p>&copy; 2026 Gokul Selvan R Kumar</p>
+        <nav class="footer-nav" aria-label="Footer">
+          <a href="index.html">Home</a>
+          <a href="resume.html">Resume</a>
+          <a href="biodata.html">Biodata</a>
+          <a href="projects.html">Projects</a>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <p>Bengaluru, Karnataka</p>
+        <p><a href="mailto:mgokulselvan@gmail.com">mgokulselvan@gmail.com</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
