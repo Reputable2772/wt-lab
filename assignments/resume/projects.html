@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Projects — Gokul Selvan R Kumar</title>
-  <meta name="description" content="Selected software projects by Gokul Selvan R Kumar.">
+  <title>Projects — Chiranthan Bharadwaj R</title>
+  <meta name="description" content="Selected software projects by Chiranthan Bharadwaj R.">
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
@@ -12,7 +12,7 @@
   <!-- The nav and footer are the same on all four pages; edit them together. -->
   <header class="site-header">
     <div class="container nav-wrap">
-      <a class="brand" href="index.html">Gokul<span>.</span></a>
+      <a class="brand" href="index.html">Chiranthan<span>.</span></a>
       <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
         <span></span><span></span><span></span>
       </button>
@@ -30,84 +30,83 @@
       <p class="eyebrow">04 / Projects</p>
       <h1>Things I've built.</h1>
       <p class="lead">
-        Three projects spanning machine learning, full-stack development, and
-        game development.
+        Three projects spanning web development, full-stack applications, and
+        command-line tooling.
       </p>
       <div class="actions">
-        <a class="btn" href="https://github.com/mgokulselvan" target="_blank" rel="noopener">GitHub profile</a>
+        <a class="btn" href="https://github.com/Reputable2772" target="_blank" rel="noopener">GitHub profile</a>
       </div>
     </section>
 
-    <section class="section" id="agnews">
-      <div class="section-head"><span class="section-num">01</span><h2>AG News Topic Classification</h2></div>
+    <section class="section" id="portfolio">
+      <div class="section-head"><span class="section-num">01</span><h2>Personal Portfolio Website</h2></div>
       <div class="prose">
         <p>
-          <strong>Problem:</strong> classify 120,000 news articles into four
-          topics — World, Sports, Business, and Sci/Tech.
+          <strong>Problem:</strong> present a clean, accessible personal site
+          that brings together a resume, biodata, and project portfolio.
         </p>
         <p>
-          An end-to-end NLP pipeline that preprocesses text with NLTK and trains
-          a recurrent neural network from scratch in TensorFlow/Keras.
+          Built as a static multi-page web application with semantic HTML5,
+          custom CSS3 design tokens, and jQuery-powered mobile navigation.
         </p>
       </div>
       <ul class="tags">
-        <li class="tag">Python</li><li class="tag">TensorFlow/Keras</li><li class="tag">NLTK</li>
-        <li class="tag">NumPy</li><li class="tag">Pandas</li>
+        <li class="tag">HTML5</li><li class="tag">CSS3</li><li class="tag">jQuery</li>
+        <li class="tag">Responsive Design</li>
       </ul>
       <ul class="feature-list">
-        <li>Tokenization, stopword removal, and WordNet lemmatization with NLTK.</li>
-        <li>One-hot hashing into a ~117K-word vocabulary, with sequences padded to 300 tokens.</li>
-        <li>Embedding (100-d) plus SimpleRNN (128 units) softmax classifier, trained on GPU.</li>
-        <li>Adam with early stopping and best-weight restoration, reaching 91.3% validation accuracy.</li>
+        <li>Four linked pages (Home, Resume, Biodata, Projects) sharing a consistent header and footer.</li>
+        <li>Responsive CSS Grid and Flexbox layouts with mobile drawer navigation.</li>
+        <li>Dedicated print stylesheet for exporting a clean resume directly from the browser.</li>
+        <li>Accessible focus indicators, semantic tables, and clean typographic hierarchy.</li>
       </ul>
     </section>
 
-    <section class="section" id="chat">
-      <div class="section-head"><span class="section-num">02</span><h2>ChatX – Real-Time Chat Application</h2></div>
+    <section class="section" id="taskmanager">
+      <div class="section-head"><span class="section-num">02</span><h2>Student Task Manager App</h2></div>
       <div class="prose">
         <p>
-          <strong>Problem:</strong> real-time one-to-one messaging with secure
-          authentication and a persistent conversation history.
+          <strong>Problem:</strong> keep track of coursework deadlines, lab
+          submissions, and project milestones in one place.
         </p>
         <p>
-          A full-stack application built with React 19, Node.js, Express 5,
-          MongoDB, and Socket.IO for live message delivery.
+          A full-stack CRUD application built with React, Node.js, Express, and
+          MongoDB for persistent task management.
         </p>
       </div>
       <ul class="tags">
-        <li class="tag">React 19</li><li class="tag">Node.js</li><li class="tag">Express 5</li>
-        <li class="tag">MongoDB</li><li class="tag">Socket.IO</li><li class="tag">JWT</li>
+        <li class="tag">React</li><li class="tag">Node.js</li><li class="tag">Express</li>
+        <li class="tag">MongoDB</li><li class="tag">REST API</li>
       </ul>
       <ul class="feature-list">
-        <li>Email/password authentication, email OTP via Nodemailer, and Google OAuth 2.0 via Passport.js.</li>
-        <li>JWTs in HTTP-only cookies securing REST endpoints and Socket.IO connections.</li>
-        <li>Socket middleware with per-user socket mapping for targeted message delivery.</li>
-        <li>MongoDB schemas for users, contacts, conversations, and messages.</li>
-        <li>React frontend with protected routes, Tailwind CSS, DaisyUI, and live message updates.</li>
+        <li>RESTful backend endpoints for creating, updating, completing, and deleting tasks.</li>
+        <li>MongoDB schemas for users, subjects, due dates, and priority levels.</li>
+        <li>Client-side filtering by subject, status, and upcoming deadline.</li>
+        <li>Token-based session handling to keep personal task lists private.</li>
       </ul>
     </section>
 
-    <section class="section" id="chess">
-      <div class="section-head"><span class="section-num">03</span><h2>Chess Game with CLI and Pygame GUI</h2></div>
+    <section class="section" id="library">
+      <div class="section-head"><span class="section-num">03</span><h2>Library Management System</h2></div>
       <div class="prose">
         <p>
-          <strong>Problem:</strong> build a complete two-player chess game with
-          both command-line and graphical interfaces.
+          <strong>Problem:</strong> manage book inventory, student borrowing,
+          and return tracking without manual spreadsheets.
         </p>
         <p>
-          Written in Python with an 8×8 matrix board and separate move
-          generation, notation, execution, and rendering layers.
+          Written in Python with an embedded SQLite database for reliable,
+          lightweight record keeping.
         </p>
       </div>
       <ul class="tags">
-        <li class="tag">Python</li><li class="tag">Pygame</li>
-        <li class="tag">Pillow</li><li class="tag">OOP</li>
+        <li class="tag">Python</li><li class="tag">SQLite</li>
+        <li class="tag">SQL</li><li class="tag">CLI</li>
       </ul>
       <ul class="feature-list">
-        <li>Pseudo-legal move generation for every piece, filtered by simulating each move and rejecting those that leave the king in check.</li>
-        <li>Castling, en passant, pawn promotion, and move history.</li>
-        <li>Checkmate, stalemate, threefold repetition, 75-move, and insufficient-material draw detection.</li>
-        <li>A 60 FPS Pygame GUI with click-to-select movement, highlighting, and a promotion picker.</li>
+        <li>Normalized SQLite tables for books, members, and active issue/return transactions.</li>
+        <li>Search by title, author, or ISBN with real-time copy availability checks.</li>
+        <li>Automatic due-date calculation and overdue item summaries.</li>
+        <li>Parameterized SQL queries and input validation for clean data integrity.</li>
       </ul>
     </section>
 
@@ -116,7 +115,7 @@
   <footer class="site-footer">
     <div class="container">
       <div class="footer-top">
-        <p>&copy; 2026 Gokul Selvan R Kumar</p>
+        <p>&copy; 2026 Chiranthan Bharadwaj R</p>
         <nav class="footer-nav" aria-label="Footer">
           <a href="index.html">Home</a>
           <a href="resume.html">Resume</a>
@@ -126,7 +125,7 @@
       </div>
       <div class="footer-bottom">
         <p>Bengaluru, Karnataka</p>
-        <p><a href="mailto:mgokulselvan@gmail.com">mgokulselvan@gmail.com</a></p>
+        <p><a href="mailto:chiranthan.bharadwajr@proton.me">chiranthan.bharadwajr@proton.me</a></p>
       </div>
     </div>
   </footer>

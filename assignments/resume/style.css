@@ -281,10 +281,7 @@ h1, h2, h3, p { margin-top: 0; }
 
 /* Resume */
 .resume-head {
-  display: grid;
-  grid-template-columns: 160px 1fr;
-  gap: 2rem;
-  align-items: center;
+  display: block;
 }
 
 .avatar {
