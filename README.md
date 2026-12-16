@@ -94,8 +94,6 @@ Outputs:
 
 ![Portfolio Resume page](./assignments/resume/output-resume.png)
 
-![Portfolio Biodata page](./assignments/resume/output-biodata.png)
-
 ![Portfolio Projects page](./assignments/resume/output-projects.png)
 
 # Assignment – Club Registration Form

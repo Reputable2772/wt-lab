@@ -4,155 +4,109 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Resume — Chiranthan Bharadwaj R</title>
-  <meta name="description" content="Resume of Chiranthan Bharadwaj R: education, technical skills, projects, and certifications.">
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <meta name="description" content="Resume of Chiranthan Bharadwaj R: education, skills, projects, and certifications.">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <!-- The nav and footer are the same on all four pages; edit them together. -->
   <header class="site-header">
     <div class="container nav-wrap">
-      <a class="brand" href="index.html">Chiranthan<span>.</span></a>
-      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
-        <span></span><span></span><span></span>
-      </button>
-      <nav class="site-nav" aria-label="Primary">
+      <a class="brand" href="index.html">Chiranthan Bharadwaj R</a>
+      <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="primary-nav">Menu</button>
+      <nav id="primary-nav" class="site-nav" aria-label="Primary">
         <a href="index.html">Home</a>
-        <a href="resume.html" class="is-active">Resume</a>
-        <a href="biodata.html">Biodata</a>
+        <a href="resume.html" aria-current="page">Resume</a>
         <a href="projects.html">Projects</a>
       </nav>
     </div>
   </header>
 
   <main class="container">
-    <section class="hero section--flush resume-intro">
-      <div class="resume-head">
-        <div>
-          <p class="eyebrow">Curriculum Vitae</p>
-          <h1>Chiranthan Bharadwaj R</h1>
-          <p class="lead">Computer Science &amp; Engineering Student</p>
-          <div class="resume-contact">
-            <span>Bengaluru, Karnataka</span>
-            <a href="mailto:chiranthan.bharadwajr@proton.me">chiranthan.bharadwajr@proton.me</a>
-            <a href="tel:+919876543210">+91 98765 43210</a>
-            <a href="https://github.com/Reputable2772" target="_blank" rel="noopener">GitHub</a>
+    <div class="cv-header">
+      <div>
+        <h1>Chiranthan Bharadwaj R</h1>
+        <p class="cv-meta">
+          Bengaluru, Karnataka &middot;
+          DOB: 1 Dec 2006 &middot;
+          <a href="mailto:chiranthan.bharadwajr@proton.me">chiranthan.bharadwajr@proton.me</a> &middot;
+          <a href="tel:+919876543210">+91 98765 43210</a> &middot;
+          <a href="https://github.com/Reputable2772" target="_blank" rel="noopener">github.com/Reputable2772</a>
+        </p>
+      </div>
+      <button type="button" id="print-resume" class="btn no-print">Print CV</button>
+    </div>
+
+    <section class="cv-row">
+      <h2>Education</h2>
+      <div>
+        <div class="cv-entry">
+          <div class="cv-entry-head">
+            <h3>Bangalore Institute of Technology, Bengaluru</h3>
+            <span class="stack-note">2024 – Present</span>
           </div>
+          <p>B.E. in Computer Science &amp; Engineering</p>
+        </div>
+        <div class="cv-entry">
+          <div class="cv-entry-head">
+            <h3>Pre-University College, Bengaluru</h3>
+            <span class="stack-note">2024</span>
+          </div>
+          <p>12th Grade (PCM + Computer Science)</p>
         </div>
       </div>
     </section>
 
-    <section class="section">
-      <div class="section-head"><span class="section-num">01</span><h2>About me</h2></div>
-      <div class="prose">
-        <p>
-          Computer Science and Engineering undergraduate at Bangalore
-          Institute of Technology. Interested in full-stack web development,
-          cloud computing, and database systems. Looking for an internship
-          where I can contribute to real software and keep learning.
-        </p>
+    <section class="cv-row">
+      <h2>Skills</h2>
+      <div class="skill-lines">
+        <p><strong>Languages:</strong> Python, JavaScript, TypeScript, C++, SQL</p>
+        <p><strong>Web &amp; Backend:</strong> HTML5, CSS3, jQuery, React.js, Node.js, Express.js, REST APIs</p>
+        <p><strong>Cloud &amp; Databases:</strong> AWS (EC2, S3, IAM), MongoDB, MySQL, SQLite</p>
+        <p><strong>Tools:</strong> Git, Docker, Linux, VS Code</p>
       </div>
     </section>
 
-    <section class="section">
-      <div class="section-head"><span class="section-num">02</span><h2>Education</h2></div>
-      <table class="table">
-        <thead>
-          <tr><th>Qualification</th><th>Institution</th><th>Year</th></tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td>B.E. Computer Science &amp; Engineering</td>
-            <td>Bangalore Institute of Technology, Bengaluru</td>
-            <td>2024 – Present</td>
-          </tr>
-          <tr>
-            <td>12th Grade (PCM + Computer Science)</td>
-            <td>Pre-University College, Bengaluru</td>
-            <td>2024</td>
-          </tr>
-        </tbody>
-      </table>
-    </section>
-
-    <section class="section">
-      <div class="section-head"><span class="section-num">03</span><h2>Technical skills</h2></div>
-      <div class="skills">
-        <div class="skill-group">
-          <h3>Programming</h3>
-          <ul><li>Python</li><li>JavaScript</li><li>TypeScript</li><li>C++</li><li>SQL</li></ul>
-        </div>
-        <div class="skill-group">
-          <h3>Cloud &amp; DevOps</h3>
-          <ul><li>AWS Core Services</li><li>IAM &amp; S3</li><li>EC2 &amp; Lambda</li><li>Docker</li><li>Linux</li></ul>
-        </div>
-        <div class="skill-group">
-          <h3>Web &amp; backend</h3>
-          <ul><li>HTML5 &amp; CSS3</li><li>React.js</li><li>Node.js</li><li>Express.js</li><li>REST APIs</li></ul>
-        </div>
-        <div class="skill-group">
-          <h3>Databases &amp; tools</h3>
-          <ul><li>MongoDB</li><li>MySQL</li><li>SQLite</li><li>Git</li><li>VS Code</li></ul>
-        </div>
+    <section class="cv-row">
+      <h2>Projects</h2>
+      <div>
+        <article class="cv-entry">
+          <div class="cv-entry-head">
+            <h3>Personal Portfolio Website</h3>
+            <span class="stack-note">HTML5, CSS3, jQuery</span>
+          </div>
+          <p>Built a responsive multi-page personal site (Home, Resume, Projects) with clean semantic HTML and print styles.</p>
+        </article>
+        <article class="cv-entry">
+          <div class="cv-entry-head">
+            <h3>Student Task Manager App</h3>
+            <span class="stack-note">React, Node.js, Express, MongoDB</span>
+          </div>
+          <p>Developed a full-stack coursework tracker with REST endpoints, priority filters, and persistent task storage.</p>
+        </article>
+        <article class="cv-entry">
+          <div class="cv-entry-head">
+            <h3>Library Management System</h3>
+            <span class="stack-note">Python, SQLite</span>
+          </div>
+          <p>Implemented a CLI catalog and lending system supporting book search, member records, and overdue tracking.</p>
+        </article>
       </div>
     </section>
 
-    <section class="section">
-      <div class="section-head"><span class="section-num">04</span><h2>Projects</h2></div>
-      <article class="entry">
-        <div class="entry-head"><h3>Personal Portfolio Website</h3><span class="meta">HTML5 · CSS3 · jQuery</span></div>
-        <p>
-          Responsive multi-page portfolio, resume, and biodata site featuring
-          semantic markup, mobile navigation, and print-friendly layouts.
-        </p>
-      </article>
-      <article class="entry">
-        <div class="entry-head"><h3>Student Task Manager App</h3><span class="meta">React · Node.js · Express · MongoDB</span></div>
-        <p>
-          Full-stack coursework and deadline tracker with REST APIs, user
-          authentication, priority filtering, and status updates.
-        </p>
-      </article>
-      <article class="entry">
-        <div class="entry-head"><h3>Library Management System</h3><span class="meta">Python · SQLite · CLI</span></div>
-        <p>
-          Command-line catalog and lending tracker supporting book inventory,
-          member records, issue/return logs, and overdue reporting.
-        </p>
-      </article>
-    </section>
-
-    <section class="section">
-      <div class="section-head"><span class="section-num">05</span><h2>Certifications &amp; achievements</h2></div>
-      <article class="entry">
-        <div class="entry-head"><h3>AWS Certified Cloud Practitioner</h3><span class="meta">Amazon Web Services</span></div>
-      </article>
-      <article class="entry">
-        <div class="entry-head"><h3>AWS Academy Graduate – Cloud Foundations</h3><span class="meta">AWS Academy</span></div>
-      </article>
-      <ul class="feature-list">
-        <li>AWS Educate Introduction to Cloud 101.</li>
-        <li>Completed Web Technologies Lab assignments and mini-projects.</li>
-        <li>Participated in department coding contests and student hackathons.</li>
+    <section class="cv-row">
+      <h2>Certifications</h2>
+      <ul class="plain-list">
+        <li><strong>AWS Certified Cloud Practitioner</strong> &mdash; Amazon Web Services</li>
+        <li><strong>AWS Academy Graduate: Cloud Foundations</strong> &mdash; AWS Academy</li>
+        <li>AWS Educate Introduction to Cloud 101</li>
+        <li>Participated in department coding contests and student hackathons</li>
       </ul>
     </section>
   </main>
 
   <footer class="site-footer">
-    <div class="container">
-      <div class="footer-top">
-        <p>&copy; 2026 Chiranthan Bharadwaj R</p>
-        <nav class="footer-nav" aria-label="Footer">
-          <a href="index.html">Home</a>
-          <a href="resume.html">Resume</a>
-          <a href="biodata.html">Biodata</a>
-          <a href="projects.html">Projects</a>
-        </nav>
-      </div>
-      <div class="footer-bottom">
-        <p>Bengaluru, Karnataka</p>
-        <p><a href="mailto:chiranthan.bharadwajr@proton.me">chiranthan.bharadwajr@proton.me</a></p>
-      </div>
+    <div class="container footer-row">
+      <p>&copy; 2026 Chiranthan Bharadwaj R</p>
+      <p>Bengaluru, Karnataka &middot; <a href="mailto:chiranthan.bharadwajr@proton.me">chiranthan.bharadwajr@proton.me</a></p>
     </div>
   </footer>
 

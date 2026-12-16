@@ -5,128 +5,88 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Projects — Chiranthan Bharadwaj R</title>
   <meta name="description" content="Selected software projects by Chiranthan Bharadwaj R.">
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <!-- The nav and footer are the same on all four pages; edit them together. -->
   <header class="site-header">
     <div class="container nav-wrap">
-      <a class="brand" href="index.html">Chiranthan<span>.</span></a>
-      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
-        <span></span><span></span><span></span>
-      </button>
-      <nav class="site-nav" aria-label="Primary">
+      <a class="brand" href="index.html">Chiranthan Bharadwaj R</a>
+      <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="primary-nav">Menu</button>
+      <nav id="primary-nav" class="site-nav" aria-label="Primary">
         <a href="index.html">Home</a>
         <a href="resume.html">Resume</a>
-        <a href="biodata.html">Biodata</a>
-        <a href="projects.html" class="is-active">Projects</a>
+        <a href="projects.html" aria-current="page">Projects</a>
       </nav>
     </div>
   </header>
 
   <main class="container">
-    <section class="hero">
-      <p class="eyebrow">04 / Projects</p>
-      <h1>Things I've built.</h1>
-      <p class="lead">
-        Three projects spanning web development, full-stack applications, and
-        command-line tooling.
+    <div class="page-head">
+      <div>
+        <h1>Projects</h1>
+        <p>Coursework and personal software projects.</p>
+      </div>
+      <a class="btn" href="https://github.com/Reputable2772" target="_blank" rel="noopener">github.com/Reputable2772 &rarr;</a>
+    </div>
+
+    <div class="filter-bar no-print" role="group" aria-label="Filter projects by stack">
+      <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">All</button>
+      <button type="button" class="filter-btn" data-filter="web" aria-pressed="false">Web</button>
+      <button type="button" class="filter-btn" data-filter="fullstack" aria-pressed="false">Full-Stack</button>
+      <button type="button" class="filter-btn" data-filter="python" aria-pressed="false">Python</button>
+    </div>
+
+    <section class="project-item" id="portfolio" data-tags="web">
+      <div class="cv-entry-head">
+        <h2>1. Personal Portfolio Website</h2>
+        <span class="stack-note">HTML5 / CSS3 / jQuery</span>
+      </div>
+      <p>
+        Static multi-page portfolio and resume site written with semantic HTML and custom
+        print-ready stylesheets.
       </p>
-      <div class="actions">
-        <a class="btn" href="https://github.com/Reputable2772" target="_blank" rel="noopener">GitHub profile</a>
-      </div>
-    </section>
-
-    <section class="section" id="portfolio">
-      <div class="section-head"><span class="section-num">01</span><h2>Personal Portfolio Website</h2></div>
-      <div class="prose">
-        <p>
-          <strong>Problem:</strong> present a clean, accessible personal site
-          that brings together a resume, biodata, and project portfolio.
-        </p>
-        <p>
-          Built as a static multi-page web application with semantic HTML5,
-          custom CSS3 design tokens, and jQuery-powered mobile navigation.
-        </p>
-      </div>
-      <ul class="tags">
-        <li class="tag">HTML5</li><li class="tag">CSS3</li><li class="tag">jQuery</li>
-        <li class="tag">Responsive Design</li>
-      </ul>
-      <ul class="feature-list">
-        <li>Four linked pages (Home, Resume, Biodata, Projects) sharing a consistent header and footer.</li>
-        <li>Responsive CSS Grid and Flexbox layouts with mobile drawer navigation.</li>
-        <li>Dedicated print stylesheet for exporting a clean resume directly from the browser.</li>
-        <li>Accessible focus indicators, semantic tables, and clean typographic hierarchy.</li>
+      <ul>
+        <li>Three linked pages (Home, Resume, Projects) sharing a consistent navigation bar and footer.</li>
+        <li>Responsive table and two-column resume layout without external UI frameworks.</li>
+        <li>Dedicated <code>@media print</code> rules for clean PDF export from the browser.</li>
       </ul>
     </section>
 
-    <section class="section" id="taskmanager">
-      <div class="section-head"><span class="section-num">02</span><h2>Student Task Manager App</h2></div>
-      <div class="prose">
-        <p>
-          <strong>Problem:</strong> keep track of coursework deadlines, lab
-          submissions, and project milestones in one place.
-        </p>
-        <p>
-          A full-stack CRUD application built with React, Node.js, Express, and
-          MongoDB for persistent task management.
-        </p>
+    <section class="project-item" id="taskmanager" data-tags="fullstack,web">
+      <div class="cv-entry-head">
+        <h2>2. Student Task Manager App</h2>
+        <span class="stack-note">React / Node.js / Express / MongoDB</span>
       </div>
-      <ul class="tags">
-        <li class="tag">React</li><li class="tag">Node.js</li><li class="tag">Express</li>
-        <li class="tag">MongoDB</li><li class="tag">REST API</li>
-      </ul>
-      <ul class="feature-list">
-        <li>RESTful backend endpoints for creating, updating, completing, and deleting tasks.</li>
-        <li>MongoDB schemas for users, subjects, due dates, and priority levels.</li>
-        <li>Client-side filtering by subject, status, and upcoming deadline.</li>
-        <li>Token-based session handling to keep personal task lists private.</li>
+      <p>
+        Full-stack task tracker for organizing coursework assignments, lab deadlines, and project milestones.
+      </p>
+      <ul>
+        <li>REST API endpoints for creating, editing, completing, and deleting tasks.</li>
+        <li>MongoDB schemas storing subjects, priority levels, and due dates.</li>
+        <li>Client-side filters by subject and completion status.</li>
       </ul>
     </section>
 
-    <section class="section" id="library">
-      <div class="section-head"><span class="section-num">03</span><h2>Library Management System</h2></div>
-      <div class="prose">
-        <p>
-          <strong>Problem:</strong> manage book inventory, student borrowing,
-          and return tracking without manual spreadsheets.
-        </p>
-        <p>
-          Written in Python with an embedded SQLite database for reliable,
-          lightweight record keeping.
-        </p>
+    <section class="project-item" id="library" data-tags="python">
+      <div class="cv-entry-head">
+        <h2>3. Library Management System</h2>
+        <span class="stack-note">Python / SQLite / CLI</span>
       </div>
-      <ul class="tags">
-        <li class="tag">Python</li><li class="tag">SQLite</li>
-        <li class="tag">SQL</li><li class="tag">CLI</li>
-      </ul>
-      <ul class="feature-list">
-        <li>Normalized SQLite tables for books, members, and active issue/return transactions.</li>
+      <p>
+        Command-line inventory and borrowing log backed by an embedded SQLite database.
+      </p>
+      <ul>
+        <li>Normalized SQLite tables for books, student members, and issue/return transactions.</li>
         <li>Search by title, author, or ISBN with real-time copy availability checks.</li>
-        <li>Automatic due-date calculation and overdue item summaries.</li>
-        <li>Parameterized SQL queries and input validation for clean data integrity.</li>
+        <li>Automated due-date calculation and overdue item summaries.</li>
       </ul>
     </section>
-
   </main>
 
   <footer class="site-footer">
-    <div class="container">
-      <div class="footer-top">
-        <p>&copy; 2026 Chiranthan Bharadwaj R</p>
-        <nav class="footer-nav" aria-label="Footer">
-          <a href="index.html">Home</a>
-          <a href="resume.html">Resume</a>
-          <a href="biodata.html">Biodata</a>
-          <a href="projects.html">Projects</a>
-        </nav>
-      </div>
-      <div class="footer-bottom">
-        <p>Bengaluru, Karnataka</p>
-        <p><a href="mailto:chiranthan.bharadwajr@proton.me">chiranthan.bharadwajr@proton.me</a></p>
-      </div>
+    <div class="container footer-row">
+      <p>&copy; 2026 Chiranthan Bharadwaj R</p>
+      <p>Bengaluru, Karnataka &middot; <a href="mailto:chiranthan.bharadwajr@proton.me">chiranthan.bharadwajr@proton.me</a></p>
     </div>
   </footer>
 

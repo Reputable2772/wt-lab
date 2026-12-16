@@ -4,161 +4,78 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Home — Chiranthan Bharadwaj R</title>
-  <meta name="description" content="Portfolio of Chiranthan Bharadwaj R, a Computer Science and Engineering student at Bangalore Institute of Technology.">
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <meta name="description" content="Personal website of Chiranthan Bharadwaj R, Computer Science and Engineering student at Bangalore Institute of Technology.">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <!-- The nav and footer are the same on all four pages; edit them together. -->
   <header class="site-header">
     <div class="container nav-wrap">
-      <a class="brand" href="index.html">Chiranthan<span>.</span></a>
-      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
-        <span></span><span></span><span></span>
-      </button>
-      <nav class="site-nav" aria-label="Primary">
-        <a href="index.html" class="is-active">Home</a>
+      <a class="brand" href="index.html">Chiranthan Bharadwaj R</a>
+      <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="primary-nav">Menu</button>
+      <nav id="primary-nav" class="site-nav" aria-label="Primary">
+        <a href="index.html" aria-current="page">Home</a>
         <a href="resume.html">Resume</a>
-        <a href="biodata.html">Biodata</a>
         <a href="projects.html">Projects</a>
       </nav>
     </div>
   </header>
 
-  <main>
-    <section class="hero container">
-      <p class="eyebrow">01 / Home</p>
-      <h1>Building things.<br>Learning constantly.</h1>
+  <main class="container">
+    <section class="intro">
+      <h1>Hi, I'm Chiranthan.</h1>
       <p class="lead">
-        I'm Chiranthan, a Computer Science and Engineering student interested in
-        web development, cloud computing, and software engineering.
+        I'm a Computer Science and Engineering undergraduate at Bangalore Institute of Technology
+        (2024–Present), based in Bengaluru. I spend most of my time working on full-stack web apps,
+        databases, and AWS cloud fundamentals.
       </p>
-      <div class="hero-meta">
-        <span>Bengaluru, Karnataka</span>
-        <span>B.E. CSE — Bangalore Institute of Technology</span>
-        <span>2024 – Present</span>
-      </div>
-      <div class="actions">
-        <a class="btn btn--primary" href="resume.html">View resume</a>
-        <a class="btn" href="#contact">Get in touch</a>
+      <div class="inline-links">
+        <a href="resume.html">View Resume &rarr;</a>
+        <a href="projects.html">Projects</a>
+        <a href="https://github.com/Reputable2772" target="_blank" rel="noopener">GitHub</a>
       </div>
     </section>
 
-    <section class="section" id="about">
-      <div class="container">
-        <div class="section-head">
-          <span class="section-num">02</span>
-          <h2>About me</h2>
-        </div>
-        <div class="prose">
-          <p>
-            I am an undergraduate in Computer Science and Engineering at
-            Bangalore Institute of Technology. My interests span full-stack web
-            development, cloud fundamentals, and database systems.
-          </p>
-          <p>
-            I learn best by building: turning an idea into a working project,
-            then refining it until the result is clear and useful. I care about
-            readable code, dependable data, and interfaces that stay out of the
-            way.
-          </p>
-        </div>
+    <section class="section-block">
+      <h2 class="section-label">Recent Projects</h2>
+      <div class="ruled-list">
+        <article class="ruled-item">
+          <div>
+            <h3><a href="projects.html#portfolio">Personal Portfolio Website</a></h3>
+            <p>Multi-page portfolio and resume site with print-friendly stylesheets.</p>
+          </div>
+          <span class="stack-note">HTML · CSS · jQuery</span>
+        </article>
+        <article class="ruled-item">
+          <div>
+            <h3><a href="projects.html#taskmanager">Student Task Manager App</a></h3>
+            <p>Coursework and deadline tracker backed by REST APIs and MongoDB.</p>
+          </div>
+          <span class="stack-note">React · Node · MongoDB</span>
+        </article>
+        <article class="ruled-item">
+          <div>
+            <h3><a href="projects.html#library">Library Management System</a></h3>
+            <p>CLI inventory and borrowing tracker using an embedded SQLite database.</p>
+          </div>
+          <span class="stack-note">Python · SQLite</span>
+        </article>
       </div>
     </section>
 
-    <section class="section" id="interests">
-      <div class="container">
-        <div class="section-head">
-          <span class="section-num">03</span>
-          <h2>Areas of interest</h2>
-        </div>
-        <ul class="tags">
-          <li class="tag">Full-Stack Development</li>
-          <li class="tag">Cloud Computing (AWS)</li>
-          <li class="tag">Backend Development</li>
-          <li class="tag">Databases</li>
-          <li class="tag">Python &amp; Scripting</li>
-          <li class="tag">Linux &amp; Open Source</li>
-        </ul>
-      </div>
-    </section>
-
-    <section class="section" id="featured">
-      <div class="container">
-        <div class="section-head">
-          <span class="section-num">04</span>
-          <h2>Featured work</h2>
-        </div>
-        <div class="grid grid--2">
-          <article class="card">
-            <h3>Personal Portfolio Website</h3>
-            <p>
-              Responsive multi-page portfolio and resume site built with semantic
-              HTML5, modern CSS3, and jQuery with print-ready layouts.
-            </p>
-            <ul class="tags">
-              <li class="tag">HTML5</li>
-              <li class="tag">CSS3</li>
-              <li class="tag">jQuery</li>
-            </ul>
-            <a class="link" href="projects.html#portfolio">View project &rarr;</a>
-          </article>
-          <article class="card">
-            <h3>Student Task Manager App</h3>
-            <p>
-              Full-stack coursework and deadline tracker with REST APIs,
-              priority filtering, and persistent storage in MongoDB.
-            </p>
-            <ul class="tags">
-              <li class="tag">React</li>
-              <li class="tag">Node.js</li>
-              <li class="tag">Express</li>
-              <li class="tag">MongoDB</li>
-            </ul>
-            <a class="link" href="projects.html#taskmanager">View project &rarr;</a>
-          </article>
-        </div>
-        <p class="section-foot"><a class="link" href="projects.html">View all three projects &rarr;</a></p>
-      </div>
-    </section>
-
-    <section class="section" id="contact">
-      <div class="container">
-        <div class="section-head">
-          <span class="section-num">05</span>
-          <h2>Contact</h2>
-        </div>
-        <ul class="contact-list">
-          <li>
-            <a href="https://github.com/Reputable2772" target="_blank" rel="noopener">
-              <strong>GitHub</strong><span>@Reputable2772</span>
-            </a>
-          </li>
-          <li>
-            <a href="mailto:chiranthan.bharadwajr@proton.me">
-              <strong>Email</strong><span>chiranthan.bharadwajr@proton.me</span>
-            </a>
-          </li>
-        </ul>
-      </div>
+    <section class="section-block" id="contact">
+      <h2 class="section-label">Contact</h2>
+      <ul class="plain-list">
+        <li>Email: <a href="mailto:chiranthan.bharadwajr@proton.me">chiranthan.bharadwajr@proton.me</a></li>
+        <li>GitHub: <a href="https://github.com/Reputable2772" target="_blank" rel="noopener">github.com/Reputable2772</a></li>
+        <li>Location: Bengaluru, Karnataka</li>
+      </ul>
     </section>
   </main>
 
   <footer class="site-footer">
-    <div class="container">
-      <div class="footer-top">
-        <p>&copy; 2026 Chiranthan Bharadwaj R</p>
-        <nav class="footer-nav" aria-label="Footer">
-          <a href="index.html">Home</a>
-          <a href="resume.html">Resume</a>
-          <a href="biodata.html">Biodata</a>
-          <a href="projects.html">Projects</a>
-        </nav>
-      </div>
-      <div class="footer-bottom">
-        <p>Bengaluru, Karnataka</p>
-        <p><a href="mailto:chiranthan.bharadwajr@proton.me">chiranthan.bharadwajr@proton.me</a></p>
-      </div>
+    <div class="container footer-row">
+      <p>&copy; 2026 Chiranthan Bharadwaj R</p>
+      <p>Bengaluru, Karnataka &middot; <a href="mailto:chiranthan.bharadwajr@proton.me">chiranthan.bharadwajr@proton.me</a></p>
     </div>
   </footer>
 

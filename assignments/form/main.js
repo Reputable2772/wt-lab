@@ -1,61 +1,74 @@
-$(document).ready(function () {
+$(function () {
   var $form = $('#registration-form');
-  var $formCard = $('#form-card');
-  var $profile = $('#profile-card');
   var $notice = $('#form-notice');
-  var $cancel = $('#cancel-button');
+  var $submitBtn = $('#submit-button');
+
+  if (!$form.length) {
+    return;
+  }
 
   function value(id) {
     return ($('#' + id).val() || '').trim();
   }
 
-  function showErrors(errors) {
-    $('.error').text('');
-    var keys = Object.keys(errors);
+  function setFieldError(inputId, errorKey, message) {
+    var $err = $('[data-error="' + errorKey + '"]').filter('small');
+    var $input = inputId ? $('#' + inputId) : $();
 
-    if (!keys.length) {
+    $err.text(message || '');
+
+    if ($input.length) {
+      $input.toggleClass('is-invalid', Boolean(message));
+      $input.attr('aria-invalid', message ? 'true' : 'false');
+      if (message && $err.attr('id')) {
+        $input.attr('aria-describedby', $err.attr('id'));
+      } else {
+        $input.removeAttr('aria-describedby');
+      }
+    }
+
+    var anyError = $form.find('small.error').toArray().some(function (el) {
+      return $(el).text().trim() !== '';
+    });
+    if (!anyError) {
       $notice.addClass('hidden');
+    }
+  }
+
+  function clearErrors() {
+    $notice.addClass('hidden');
+    $form.find('.is-invalid').removeClass('is-invalid');
+    $form.find('input, select, textarea').attr('aria-invalid', 'false').removeAttr('aria-describedby');
+    $form.find('small.error').text('');
+  }
+
+  $form.on('input change', 'input, select, textarea', function () {
+    var $el = $(this);
+    var name = $el.attr('name');
+
+    if (name === 'interests[]') {
+      if ($('input[name="interests[]"]:checked').length) {
+        setFieldError(null, 'interests', '');
+      }
       return;
     }
 
-    $notice.removeClass('hidden');
-    keys.forEach(function (key) {
-      $('[data-error="' + key + '"]').text(errors[key]);
-    });
-  }
-
-  function fillProfile() {
-    var interests = [];
-
-    $('input[name="interests[]"]:checked').each(function () {
-      interests.push($(this).val());
-    });
-
-    $('.p-name').text(value('name'));
-    $('.p-email').text(value('email'));
-    $('.p-phone').text(value('phone'));
-    $('.p-college').text(value('college'));
-    $('.p-usn').text(value('usn'));
-    $('.p-semester').text(value('semester'));
-    $('.p-interests').text(interests.join(', '));
-    $('.p-experience').text($('input[name="experience"]:checked').val());
-    $('.p-reason').text(value('reason'));
-
-    var github = value('github');
-
-    if (github) {
-      $('#p-github-link').attr('href', github).text(github).show();
-      $('#p-github-empty').hide();
-    } else {
-      $('#p-github-link').hide();
-      $('#p-github-empty').show();
+    if (name === 'experience') {
+      if ($('input[name="experience"]:checked').length) {
+        setFieldError(null, 'experience', '');
+      }
+      return;
     }
-  }
+
+    if ($el.attr('id')) {
+      setFieldError($el.attr('id'), $el.attr('id'), '');
+    }
+  });
 
   $form.on('submit', function (event) {
-    event.preventDefault();
-
     var errors = {};
+    var firstInvalidId = null;
+
     var email = value('email');
     var phone = value('phone');
     var github = value('github');
@@ -92,30 +105,32 @@ $(document).ready(function () {
 
     if (!value('reason')) errors.reason = 'Tell us why you want to join.';
 
-    showErrors(errors);
+    clearErrors();
 
-    if (Object.keys(errors).length) return;
+    var keys = Object.keys(errors);
+    if (keys.length) {
+      event.preventDefault();
+      $notice.removeClass('hidden');
 
-    fillProfile();
-    $formCard.addClass('hidden');
-    $profile.removeClass('hidden');
-    $cancel.addClass('hidden');
-  });
+      keys.forEach(function (key) {
+        var isField = key !== 'interests' && key !== 'experience';
+        setFieldError(isField ? key : null, key, errors[key]);
+        if (isField && !firstInvalidId) {
+          firstInvalidId = key;
+        }
+      });
 
-  $('#edit-button').on('click', function () {
-    $profile.addClass('hidden');
-    $formCard.removeClass('hidden');
-    $cancel.removeClass('hidden');
-    $('#name').focus();
-  });
+      if (firstInvalidId) {
+        $('#' + firstInvalidId).focus();
+      }
+      return;
+    }
 
-  $cancel.on('click', function () {
-    $formCard.addClass('hidden');
-    $profile.removeClass('hidden');
+    // Allow native POST submission to index.php (which sets the cookie and redirects)
+    $submitBtn.prop('disabled', true).text('Submitting...');
   });
 
   $form.on('reset', function () {
-    $('.error').text('');
-    $notice.addClass('hidden');
+    setTimeout(clearErrors, 0);
   });
 });
